@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Museo de Historia Natural y Cultura Ambiental</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<div class="topbar">
+  <span>📍 Bosque de Chapultepec, 1ª Sección · Ciudad de México</span>
+</div>
+
+<header>
+  <div class="logo-area">
+    <div class="logo-icon">🌿</div>
+    <div class="logo-text">
+      <h1>Museo de Historia Natural<br>y Cultura Ambiental</h1>
+      <span>Ciudad de México · Desde 1964</span>
+    </div>
+  </div>
+  <a href="tienda.html" class="cart-btn">
+    🛒 Carrito <span class="cart-count" id="cartCount">0</span>
+  </a>
+</header>
+
+<nav>
+  <ul>
+    <li class="active"><a href="index.html">Home</a></li>
+    <li>
+      <a href="#">Áreas ▾</a>
+      <ul class="dropdown">
+        <li><a href="galeria.html?area=universo">Origen del Universo</a></li>
+        <li><a href="galeria.html?area=tierra">Origen de la Tierra</a></li>
+        <li><a href="galeria.html?area=vida">Origen de la Vida</a></li>
+        <li><a href="galeria.html?area=evolucion">Evolución de la Vida</a></li>
+        <li><a href="galeria.html?area=diversidad">Diversidad Biológica</a></li>
+        <li><a href="galeria.html?area=mexico">México Megadiverso</a></li>
+        <li><a href="galeria.html">Ver galería completa</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#">Acerca del Museo ▾</a>
+      <ul class="dropdown">
+        <li><a href="index.html#historia">Historia del museo</a></li>
+        <li><a href="http://www.data.sedema.cdmx.gob.mx/museodehistorianatural/images/secciones/quienes-somos/mas-sobre-el-mhnca/PLANO%20INTERNO_web_El%20museo%20hoy.jpg">Distribución del museo</a></li>
+        <li><a href="#horarios">Horarios</a></li>
+        <li><a href="https://www.allbiz.mx/museo-de-historia-natural_9w-55-5515-0739">Ubicación y datos generales</a></li>
+      </ul>
+    </li>
+    <li class="tienda-nav"><a href="tienda.html">🛍 Tienda</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-leaf">🌿</div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Explora la naturaleza</div>
+    <h2>Descubre el origen<br>de <em>todo lo vivo</em></h2>
+    <p>Un viaje desde el Big Bang hasta la extraordinaria biodiversidad de México. Conoce la historia de la vida en la Tierra a través de colecciones únicas y exhibiciones interactivas.</p>
+    <div class="hero-btns">
+      <a href="#areas" class="btn-primary">Explorar áreas</a>
+      <a href="tienda.html" class="btn-outline">Visitar tienda</a>
+    </div>
+  </div>
+</section>
+
+<!-- AREAS -->
+<section class="acceso-rapido" id="areas">
+  <div class="section-header">
+    <span class="section-label">Exposiciones permanentes</span>
+    <h2 class="section-title">Áreas del Museo</h2>
+  </div>
+  <div class="areas-grid">
+    <a href="galeria.html?area=universo" class="area-card">
+      <span class="area-icon">🌌</span>
+      <h3>Origen del Universo</h3>
+      <p>El Big Bang y la formación de galaxias y sistemas solares.</p>
+      <span class="ver-galeria">Ver galería →</span>
+    </a>
+    <a href="galeria.html?area=tierra" class="area-card">
+      <span class="area-icon">🌍</span>
+      <h3>Origen de la Tierra</h3>
+      <p>Formación del planeta, tectónica de placas y geología.</p>
+      <span class="ver-galeria">Ver galería →</span>
+    </a>
+    <a href="galeria.html?area=vida" class="area-card">
+      <span class="area-icon">🦠</span>
+      <h3>Origen de la Vida</h3>
+      <p>De los primeros microorganismos a las formas de vida complejas.</p>
+      <span class="ver-galeria">Ver galería →</span>
+    </a>
+    <a href="galeria.html?area=evolucion" class="area-card">
+      <span class="area-icon">🦕</span>
+      <h3>Evolución de la Vida</h3>
+      <p>Darwin, selección natural y la historia evolutiva.</p>
+      <span class="ver-galeria">Ver galería →</span>
+    </a>
+    <a href="galeria.html?area=diversidad" class="area-card">
+      <span class="area-icon">🦋</span>
+      <h3>Diversidad Biológica</h3>
+      <p>Los cinco reinos y la riqueza de las especies.</p>
+      <span class="ver-galeria">Ver galería →</span>
+    </a>
+    <a href="galeria.html?area=mexico" class="area-card">
+      <span class="area-icon">🌵</span>
+      <h3>México Megadiverso</h3>
+      <p>México entre los 5 países con mayor biodiversidad del mundo.</p>
+      <span class="ver-galeria">Ver galería →</span>
+    </a>
+  </div>
+</section>
+
+<!-- TIENDA PREVIEW -->
+<section class="tienda-preview">
+  <div class="section-header">
+    <span class="section-label">Tienda oficial</span>
+    <h2 class="section-title">Productos destacados</h2>
+  </div>
+  <div class="productos-grid">
+    <div class="producto-card" onclick="addToCart('Libro Biodiversidad', 320)">
+      <div class="producto-img">
+        <img src="imagenes/Libro.png" alt="Libro Biodiversidad" style="width:100%;height:100%;object-fit:cover"/>
+              </div>
+      <div class="producto-info">
+        <h4>Libro Biodiversidad</h4>
+        <p>Libro ilustrado con más de 200 especies endémicas.</p>
+        <div class="producto-footer">
+          <span class="producto-precio">$320</span>
+          <button class="add-cart-btn">+ Carrito</button>
+        </div>
+      </div>
+    </div>
+    <div class="producto-card" onclick="addToCart('Poster Sistema Solar', 180)">
+      <div class="producto-img">
+        <img src="imagenes/Poster.png" alt="Poster Sistema Solar" style="width:100%;height:100%;object-fit:cover"/>
+      </div>
+      <div class="producto-info">
+        <h4>Poster Sistema Solar</h4>
+        <p>Impresión en alta resolución 60×90 cm, papel premium.</p>
+        <div class="producto-footer">
+          <span class="producto-precio">$180</span>
+          <button class="add-cart-btn">+ Carrito</button>
+        </div>
+      </div>
+    </div>
+    <div class="producto-card" onclick="addToCart('Kit Explorador Junior', 450)">
+      <div class="producto-img">
+        <img src="imagenes/Kit.png" alt="Kit Explorador Junior" style="width:100%;height:100%;object-fit:cover"/>
+      </div>
+      <div class="producto-info">
+        <h4>Kit Explorador Junior</h4>
+        <p>Lupa, brújula, libreta de campo y guía de fauna.</p>
+        <div class="producto-footer">
+          <span class="producto-precio">$450</span>
+          <button class="add-cart-btn">+ Carrito</button>
+        </div>
+      </div>
+    </div>
+    <div class="producto-card" onclick="addToCart('Puzzle Árbol Filogenético', 200)">
+      <div class="producto-img">
+        <img src="imagenes/Puzzle.png" alt="Puzzle Árbol Filogenético" style="width:100%;height:100%;object-fit:cover"/>
+      </div>
+      <div class="producto-info">
+        <h4>Puzzle Árbol Filogenético</h4>
+        <p>Puzzle de cartón reciclado con ilustración del árbol filogenético.</p>
+        <div class="producto-footer">
+          <span class="producto-precio">$200</span>
+          <button class="add-cart-btn">+ Carrito</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ver-tienda-cta">
+    <a href="tienda.html" class="btn-primary">Ver todos los productos →</a>
+  </div>
+</section>
+
+<!-- INFO STRIP -->
+<div class="info-strip">
+  <a href="https://www.allbiz.mx/museo-de-historia-natural_9w-55-5515-0739" id="horarios" class="info-box">
+    <span class="info-box-icon">🕐</span>
+    <h4>Horarios</h4>
+    <p>Martes a Domingo<br>10:00 – 17:00 hrs<br>Lunes cerrado</p>
+    <span class="tag">Ver más →</span>
+</a>
+  <a href="https://maps.app.goo.gl/bFU3nQT28XZzLcr36" id="ubicacion" target="_blank" rel="noopener" class="info-box">
+    <span class="info-box-icon">📍</span>
+    <h4>Ubicación</h4>
+    <p>Bosque de Chapultepec, 1ª Sección, CDMX. Frente al Lago Mayor.</p>
+    <span class="tag">Cómo llegar →</span>
+  </a>
+  <a href="http://data.sedema.cdmx.gob.mx/museodehistorianatural/?view=featured" class="info-box">
+    <span class="info-box-icon">🏛️</span>
+    <h4>Institución</h4>
+    <p>Administrado por la Secretaría del Medio Ambiente del GDF.</p>
+    <span class="tag">Más información →</span>
+  </a>
+</div>
+
+<!-- HISTORIA -->
+<section class="content-section" id="historia">
+  <div class="two-col">
+    <div class="img-placeholder">
+      <img src="imagenes/FotoGrupal.png" alt="Imagen Grupal" style="width:100%;height:100%;object-fit:cover"/>
+    </div>
+    <div class="two-col-text">
+      <span class="section-label">Historia</span>
+      <h2>Más de 60 años al servicio de la educación</h2>
+      <p>Fundado en 1964, el Museo de Historia Natural ha sido un referente en la educación científica y ambiental de México. Sus salas permanentes recorren los grandes temas de la ciencia natural.</p>
+      <p>A lo largo de su historia, el museo ha renovado constantemente sus colecciones para acercar el conocimiento científico a todos los públicos.</p>
+      <a href="#historia" class="btn-primary">Conocer la historia</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>Museo de Historia Natural<br>y Cultura Ambiental</h3>
+      <p>Un espacio dedicado a la divulgación científica y a la educación ambiental en México.</p>
+    </div>
+    <div>
+      <h4>Áreas</h4>
+      <ul>
+        <li><a href="galeria.html?area=universo">Origen del Universo</a></li>
+        <li><a href="galeria.html?area=tierra">Origen de la Tierra</a></li>
+        <li><a href="galeria.html?area=evolucion">Evolución de la Vida</a></li>
+        <li><a href="galeria.html?area=mexico">México Megadiverso</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Museo</h4>
+      <ul>
+        <li><a href="#historia">Historia</a></li>
+        <li><a href="#horarios">Horarios</a></li>
+        <li><a href="#ubicacion">Dirección</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Tienda</h4>
+      <ul>
+        <li><a href="tienda.html">Todos los productos</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="#">55 5515 6304</a></li>
+        <li><a href="https://www.facebook.com/museodehistorianaturalcdmx/">Facebook</a></li>
+        <li><a href="https://www.instagram.com/mhnca/">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Museo de Historia Natural y Cultura Ambiental · Ciudad de México</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+  // Leer del mismo lugar que tienda.html
+  function getBadgeCount() {
+    return JSON.parse(localStorage.getItem('museoCartItems') || '[]')
+      .reduce(function(s, i) { return s + i.cantidad; }, 0);
+  }
+
+  document.getElementById('cartCount').textContent = getBadgeCount();
+
+  function addToCart(nombre, precio) {
+    var items = JSON.parse(localStorage.getItem('museoCartItems') || '[]');
+    var existing = items.find(function(i) { return i.nombre === nombre; });
+    if (existing) {
+      existing.cantidad++;
+    } else {
+      items.push({ nombre: nombre, precio: precio, cantidad: 1 });
+    }
+    localStorage.setItem('museoCartItems', JSON.stringify(items));
+    document.getElementById('cartCount').textContent = getBadgeCount();
+    showToast('✅ ' + nombre + ' agregado');
+  }
+
+  function showToast(msg) {
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(function() { t.classList.remove('show'); }, 3000);
+  }
+</script>
+</body>
+</html>

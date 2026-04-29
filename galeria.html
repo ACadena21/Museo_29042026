@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Galería · Museo de Historia Natural y Cultura Ambiental</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<div class="topbar">
+  <span>📍 Bosque de Chapultepec, 1ª Sección · Ciudad de México</span>
+</div>
+
+<header>
+  <div class="logo-area">
+    <div class="logo-icon">🌿</div>
+    <div class="logo-text">
+      <h1>Museo de Historia Natural<br>y Cultura Ambiental</h1>
+      <span>Ciudad de México · Desde 1964</span>
+    </div>
+  </div>
+  <a href="tienda.html" class="cart-btn">
+    🛒 Carrito <span class="cart-count" id="cartCount">0</span>
+  </a>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li class="active">
+      <a href="#">Áreas ▾</a>
+      <ul class="dropdown">
+        <li><a href="galeria.html?area=universo">Origen del Universo</a></li>
+        <li><a href="galeria.html?area=tierra">Origen de la Tierra</a></li>
+        <li><a href="galeria.html?area=vida">Origen de la Vida</a></li>
+        <li><a href="galeria.html?area=evolucion">Evolución de la Vida</a></li>
+        <li><a href="galeria.html?area=diversidad">Diversidad Biológica</a></li>
+        <li><a href="galeria.html?area=mexico">México Megadiverso</a></li>
+        <li><a href="galeria.html">Ver galería completa</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#">Acerca del Museo ▾</a>
+      <ul class="dropdown">
+        <li><a href="#">Historia del museo</a></li>
+        <li><a href="#">Horarios</a></li>
+        <li><a href="#">Ubicación</a></li>
+      </ul>
+    </li>
+    <li class="tienda-nav"><a href="tienda.html">🛍 Tienda</a></li>
+  </ul>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="breadcrumb">
+    <a href="index.html">Home</a>
+    <span>›</span>
+    <a href="#">Áreas</a>
+    <span>›</span>
+    <span class="current" id="breadcrumbArea">Galería</span>
+  </div>
+  <h2>Galería de <em id="heroAreaName">Imágenes</em></h2>
+  <p id="heroDesc">Explora nuestra colección fotográfica y de ilustraciones científicas sobre la historia natural de nuestro planeta.</p>
+</div>
+
+<!-- TABS DE AREA -->
+<div class="area-tabs">
+  <button class="area-tab" data-area="todas" onclick="setArea('todas')">Todas las áreas</button>
+  <button class="area-tab" data-area="universo" onclick="setArea('universo')">🌌 Universo</button>
+  <button class="area-tab" data-area="tierra" onclick="setArea('tierra')">🌍 La Tierra</button>
+  <button class="area-tab" data-area="vida" onclick="setArea('vida')">🦠 Origen de la Vida</button>
+  <button class="area-tab" data-area="evolucion" onclick="setArea('evolucion')">🦕 Evolución</button>
+  <button class="area-tab" data-area="diversidad" onclick="setArea('diversidad')">🦋 Diversidad</button>
+  <button class="area-tab" data-area="mexico" onclick="setArea('mexico')">🌵 México</button>
+</div>
+
+<!-- DESCRIPCION AREA -->
+<div class="area-desc">
+  <div class="area-desc-icon" id="areaIcon">🌿</div>
+  <div class="area-desc-text">
+    <h3 id="areaDescTitle">Colección completa</h3>
+    <p id="areaDescText">Explora todas las salas y sus representaciones visuales. Fotografías científicas, ilustraciones botánicas, modelos tridimensionales y material educativo de alta calidad.</p>
+    <div class="area-desc-meta">
+      <div class="meta-item"><strong id="metaFotos"> 4 </strong><span>Fotografías</span></div>
+      <div class="meta-item"><strong id="metaIlust"> 4 </strong><span>Ilustraciones</span></div>
+      <div class="meta-item"><strong id="metaModelos"> 6 </strong><span>Modelos 3D</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- GALERIA -->
+<div class="galeria-container">
+  <div class="galeria-controles">
+    <div class="galeria-filtros">
+      <button class="filtro-btn active" onclick="filterType(this, 'todos')">Todos</button>
+      <button class="filtro-btn" onclick="filterType(this, 'fotografia')">Fotografía</button>
+      <button class="filtro-btn" onclick="filterType(this, 'ilustracion')">Ilustración</button>
+      <button class="filtro-btn" onclick="filterType(this, 'modelo')">Modelos</button>
+    </div>
+    <span class="galeria-count" id="galeriaCount">18 imágenes</span>
+  </div>
+  <div class="masonry-grid" id="masonryGrid"></div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+  <div class="lightbox-content" onclick="event.stopPropagation()">
+    <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+    <div class="lightbox-img" id="lbImg">🌌</div>
+    <div class="lightbox-info">
+      <h3 id="lbTitle"></h3>
+      <p id="lbDesc"></p>
+      <span class="area-tag" id="lbArea"></span>
+    </div>
+    <div class="lightbox-nav">
+      <button class="lb-nav-btn" onclick="navLightbox(-1)">← Anterior</button>
+      <button class="lb-nav-btn" onclick="navLightbox(1)">Siguiente →</button>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>Museo de Historia Natural<br>y Cultura Ambiental</h3>
+      <p>Un espacio dedicado a la divulgación científica y la educación ambiental en México.</p>
+    </div>
+    <div>
+      <h4>Áreas</h4>
+      <ul>
+        <li><a href="galeria.html?area=universo">Origen del Universo</a></li>
+        <li><a href="galeria.html?area=tierra">Origen de la Tierra</a></li>
+        <li><a href="galeria.html?area=evolucion">Evolución</a></li>
+        <li><a href="galeria.html?area=mexico">México Megadiverso</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Museo</h4>
+      <ul>
+        <li><a href="index.html#historia">Historia</a></li>
+        <li><a href="index.html#horarios">Horarios</a></li>
+        <li><a href="index.html#ubicacion">Dirección</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Tienda</h4>
+      <ul>
+        <li><a href="tienda.html">Todos los productos</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="#">55 5515 6304</a></li>
+        <li><a href="https://www.facebook.com/museodehistorianaturalcdmx/">Facebook</a></li>
+        <li><a href="https://www.instagram.com/mhnca/">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Museo de Historia Natural y Cultura Ambiental</span>
+  </div>
+</footer>
+
+<script>
+  // ── DATOS ──
+  var areasData = {
+    todas:     { name: 'Imágenes',            hero: 'Explora nuestra colección completa de todas las salas del museo.',               icon: '🌿', title: 'Colección completa',          desc: 'Fotografías, ilustraciones y modelos de cada área del museo.',                                             fotos: 48, ilust: 12, modelos: 6 },
+    universo:  { name: 'Origen del Universo', hero: 'El Big Bang, las galaxias, nebulosas y la formación de nuestro sistema solar.',  icon: '🌌', title: 'Sala Origen del Universo',    desc: 'Desde el Big Bang hasta la formación de estrellas y planetas. Imágenes del telescopio Hubble.',          fotos: 12, ilust: 4,  modelos: 2 },
+    tierra:    { name: 'Origen de la Tierra', hero: 'Formación del planeta, volcanes, tectónica de placas y geología histórica.',     icon: '🌍', title: 'Sala Origen de la Tierra',    desc: 'Rocas, minerales, fósiles y mapas geológicos de los 4,600 millones de años de historia del planeta.',   fotos: 10, ilust: 3,  modelos: 2 },
+    vida:      { name: 'Origen de la Vida',   hero: 'Los primeros microorganismos y el surgimiento de la vida en los océanos.',        icon: '🦠', title: 'Sala Origen de la Vida',     desc: 'Stromatolitos, células primitivas y el salto de lo inorgánico a lo orgánico.',                          fotos: 8,  ilust: 5,  modelos: 1 },
+    evolucion: { name: 'Evolución de la Vida',hero: 'Darwin, la selección natural y el árbol de la vida que conecta a todas las especies.', icon: '🦕', title: 'Sala Evolución de la Vida', desc: 'Dinosaurios, mamíferos primitivos y la historia del cambio de las especies a lo largo del tiempo.',    fotos: 14, ilust: 6,  modelos: 3 },
+    diversidad:{ name: 'Diversidad Biológica',hero: 'Los cinco reinos de la vida y la increíble variedad de formas y adaptaciones.',  icon: '🦋', title: 'Sala Diversidad Biológica',  desc: 'Insectos, plantas, hongos, animales vertebrados e invertebrados en toda su riqueza.',                    fotos: 18, ilust: 8,  modelos: 2 },
+    mexico:    { name: 'México Megadiverso',  hero: 'México, uno de los 5 países más biodiversos del mundo.',                         icon: '🌵', title: 'Sala México Megadiverso',    desc: 'Selvas, desiertos, costas y montañas que albergan miles de especies endémicas.',                        fotos: 16, ilust: 5,  modelos: 2 }
+  };
+
+var items = [];
+
+fetch('http://localhost:3000/galeria')
+  .then(function(res) { return res.json(); })
+  .then(function(data) {
+    items = data;
+    setArea(urlParam);
+  });
+
+  var currentArea = 'todas';
+  var currentType = 'todos';
+  var currentIndex = 0;
+  var filteredItems = [];
+
+  function setArea(area) {
+    currentArea = area;
+    var data = areasData[area];
+    document.getElementById('heroAreaName').textContent = data.name;
+    document.getElementById('heroDesc').textContent = data.hero;
+    document.getElementById('breadcrumbArea').textContent = data.name;
+    document.getElementById('areaIcon').textContent = data.icon;
+    document.getElementById('areaDescTitle').textContent = data.title;
+    document.getElementById('areaDescText').textContent = data.desc;
+    document.getElementById('metaFotos').textContent = data.fotos;
+    document.getElementById('metaIlust').textContent = data.ilust;
+    document.getElementById('metaModelos').textContent = data.modelos;
+    document.querySelectorAll('.area-tab').forEach(function(t) { t.classList.toggle('active', t.dataset.area === area); });
+    renderGallery();
+  }
+
+  function filterType(btn, type) {
+    currentType = type;
+    document.querySelectorAll('.filtro-btn').forEach(function(b) { b.classList.remove('active'); });
+    btn.classList.add('active');
+    renderGallery();
+  }
+
+  function renderGallery() {
+    filteredItems = items.filter(function(i) {
+      var areaOk = currentArea === 'todas' || i.area === currentArea;
+      var typeOk = currentType === 'todos' || i.type === currentType;
+      return areaOk && typeOk;
+    });
+    document.getElementById('galeriaCount').textContent = filteredItems.length + ' imágenes';
+
+    var html = filteredItems.map(function(item, idx) {
+      return '<div class="galeria-item ' + item.size + '" onclick="openLightbox(' + idx + ')">' +
+        '<img src="' + item.img + '" alt="' + item.title + '" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s"/>' +
+        '<div class="galeria-overlay">' +
+          '<h4>' + item.title + '</h4>' +
+          '<p>' + item.desc + '</p>' +
+          '<span class="tag">' + item.type + '</span>' +
+        '</div>' +
+        '<div class="expand-icon">⊞</div>' +
+      '</div>';
+    }).join('');
+
+    document.getElementById('masonryGrid').innerHTML = html;
+  }
+
+  function openLightbox(idx) {
+    currentIndex = idx;
+    var item = filteredItems[idx];
+    document.getElementById('lbImg').innerHTML = '<img src="' + item.img + '" alt="' + item.title + '" style="width:100%;height:100%;object-fit:cover"/>';
+    document.getElementById('lbTitle').textContent = item.title;
+    document.getElementById('lbDesc').textContent = item.desc;
+    document.getElementById('lbArea').textContent = areasData[item.area].name;
+    document.getElementById('lightbox').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox(e) {
+    if (!e || e.target === document.getElementById('lightbox')) {
+      document.getElementById('lightbox').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+  }
+
+  function navLightbox(dir) {
+    currentIndex = (currentIndex + dir + filteredItems.length) % filteredItems.length;
+    openLightbox(currentIndex);
+  }
+
+  // Leer parámetro de URL
+  var urlParam = new URLSearchParams(window.location.search).get('area') || 'todas';
+  setArea(urlParam);
+
+  // Badge carrito
+  document.getElementById('cartCount').textContent = JSON.parse(localStorage.getItem('museoCartItems') || '[]').reduce(function(s, i) { return s + i.cantidad; }, 0);
+</script>
+</body>
+</html>

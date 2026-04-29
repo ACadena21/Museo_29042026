@@ -1,0 +1,44 @@
+{
+  "productos": [
+    { "id": 1, "nombre":"Libro Biodiversidad", "img": "imagenes/Libro.png","desc": "Libro ilustrado con más de 200 especies endémicas.",          "precio": 320, "emoji": "📚", "cat": "libros",    "badge": "Nuevo",   "badgeClass": "badge-new", "stock": 15 },
+    { "id": 2, "nombre": "Poster Sistema Solar", "img": "imagenes/Poster.png","desc": "Impresión en alta resolución 60×90 cm, papel premium.",       "precio": 180, "emoji": "🪐", "cat": "posters",   "badge": "",        "badgeClass": "",          "stock": 20 },
+    { "id": 3, "nombre": "Kit Explorador Junior", "img": "imagenes/Kit.png","desc": "Lupa, brújula, libreta de campo y guía de fauna.",            "precio": 450, "emoji": "🔭", "cat": "kits",      "badge": "Popular", "badgeClass": "badge-pop", "stock": 10 },
+    {"id": 4, "nombre": "Guia de campo de aves de Mexico", "img": "imagenes/Guiaaves.png", "desc": "Identifica más de 100 especies de aves mexicanas.",           "precio": 250, "emoji": "🐦", "cat": "libros",    "badge": "",        "badgeClass": "",          "stock": 12 },
+    {"id": 5, "nombre": "Puzzle de 1000 piezas de Arbol Filogenetico", "img": "imagenes/Puzzle.png", "desc": "Puzzle de cartón reciclado con ilustración del árbol filogenético.", "precio": 200, "emoji": "🧩", "cat": "Para niños",     "badge": "",        "badgeClass": "",          "stock": 8 },
+    {"id": 6, "nombre": "Peluche de Ajolote", "img": "imagenes/Ajolote.png", "desc": "Peluche de algodón con diseño del ajolote.", "precio": 350, "emoji": "🧸", "cat": "para niños",      "badge": "Nuevo",   "badgeClass": "badge-new", "stock": 25 },
+    {"id":7, "nombre":"Taza mariposa Monarca","img": "imagenes/tazamonarca.png", "desc": "Taza de ceramica blanca con ilustracion de mariposa monarca", "precio": 100, "cat":"souvenirs","stock":50},
+    {"id":8, "nombre":"Caja de coleccion de minerales", "img": "imagenes/minerales.png", "desc":"Caja de coleccion de minerales de Mexico","precio":800,"cat":"posters","badge":"Popular","badgeClass":"badge-new","stock":20}
+
+
+  ],
+  "pedidos": [],
+  "galeria": [
+    { "img": "imagenes/Univ1.png", "title": "Universo","desc": "Evolucion Quimica del Universo","area": "universo",   "size": "tall",   "type": "fotografia" },
+    {"img": "imagenes/Univ8.png", "title": "Planeta Tierra","desc": "Planeta tierra","area": "universo","size": "medium", "type": "fotografia"   },
+    {"img": "imagenes/Univ10.png", "title":"Capas de la tierra", "desc":"Interactua con las capas de la tierra", "area":"tierra",     "size":"medium", "type":"fotografia" },
+    {"img": "imagenes/Univ7.png", "title":"Planeta Marte", "desc":"Marte planeta rojo", "area":"universo","size":"tall",   "type":"fotografia" },
+    { "img": "imagenes/Univ1.1.png", "title": "Luna","desc": "Representacin de la Luna ","area": "universo","size": "medium", "type": "fotografia" },
+    {"img":"imagenes/img162.png", "title":"Diversiad en Mexico","desc":"Ven y descubre la diversidad de especies en Mexico.",                 "area":"mexico",     "size":"medium", "type":"fotografia" },
+    { "img": "imagenes/img38.png", "title": "Axolote","desc": "Especie endémica de Xochimilco, en peligro.","area": "mexico",     "size": "medium", "type": "fotografia" },
+    { "img": "imagenes/img103.png", "title": "Esqueleto de Dinosaurio",  "desc": "Réplica de dinosaurio, 26 metros de longitud.",  "area": "evolucion",  "size": "tall",   "type": "modelo"},
+    { "img":"imagenes/andromeda.png","title": "Galaxia Andromeda", "desc": "Interactua para conocer más sobre esta galaxia.",                "area": "universo", "size": "short",  "type": "modelo"},
+    {"img":"imagenes/satelitetierra.png","title":"Luna satelite de la tierra","desc":"Conce mas acerca de la Luna el satelite natural de la tierra","area":"tierra","size":"medium", "type":"modelo"},
+    { "img":"imagenes/Univ13.png", "title": "Movimientos del planeta Tierra.","desc": "Descubre mas acerca del movimiento de la tierra.",                "area": "tierra",     "size": "medium", "type": "ilustracion" },
+    { "img":"imagenes/Univ14.png", "title": "Elevacion","desc": "Conoce mas acerca de la elevacion a nivel mundial","area": "tierra",  "size": "medium",   "type": "ilustracion"},
+    { "img":"imagenes/expansionuniv.png","title": "Maqueta de Expansion del Universo","desc": "Réplica del primer telescopio astronómico.","area": "universo",   "size": "short",  "type": "modelo"     },
+    { "img":"imagenes/Univ15.png", "title": "Clima","desc": "Conoce el clima en cada parte de la tierra","area": "tierra","size": "medium", "type": "ilustracion"},
+    { "img":"imagenes/elementos.png", "title": "Elementos quimicos","desc": "Conoce e interactua con elos Elementos quimicos que hay en la tierra.","area": "tierra",       "size": "medium",  "type": "modelo"     },
+    { "img":"imagenes/Univ6.png", "title": "Flourita","desc": "La fluorita es un mineral inorgánico, suave y vítreo, conocido por su gran variedad de colores púrpura, verde, amarillo y su intensa fluorescencia bajo luz ultravioleta.",                    "area": "tierra", "size": "medium", "type": "fotografia" },
+    { "img":"imagenes/img115.png", "title": "Minerales","desc": "Ven a conocer los diferentes minerale y de donde se encontraron",               "area": "tierra", "size": "tall",   "type": "fotografia" },
+    {"img":"imagenes/img124.png","title":"Origen de la vida", "desc": "Descubre como se origino la vida","area":"vida","size":"medium","type":"fotografia"},
+    {"img":"imagenes/img112.png","title":"Celula","desc":"Partes de una celula.","area":"vida","size":"short", "type":"fotografia" },
+    { "img":"imagenes/img25.png", "title": "Animales del desierto","desc": "Conoce la fauna que habita en los desiertos.","area": "mexico","size": "medium", "type": "fotografia" },
+    { "img":"imagenes/img1.png", "title": "Sistemas Hidrotermales","desc": "Conoce lugares donde pudo originarse la vida","area": "tierra","size": "short",  "type": "fotografia" },
+    {"img":"imagenes/img121.png","title":"Partes de una celula","desc":"Interactua y conoce las partes de una celula","area":"vida","size":"tall","type":"modelo"},
+    {"img":"imagenes/img132.png","title":"Sala de interacciones","desc":"Conoce la sala de interacciones donde aprenderas acerca de las celulas, moleculas y mas.","area":"vida","size":"tall","type":"fotografia"},
+    {"img":"imagenes/img131.png","title":"Sala de moleculas","desc":"Conoce la sala con diferentes modelos moleculares","area":"vida","size":"medium","type":"fotografia"},
+    { "img":"imagenes/img2.png", "title": "Tortugas en peligro de extincion","desc": "Tortuga marina", "area": "diversidad", "size": "medium", "type": "fotografia" },
+    {"img":"imagenes/img21.png","title":"Anemonas","desc":"Conoce las diferentes anemonas","area":"diversidad","size":"short","type":"fotografia"},
+    {"img":"imagenes/img22.png","title":"Medusas","desc":"Conoce mas acerca de las medusas","area":"diversidad","size":"medium","type":"fotografia"}
+  ]
+}
