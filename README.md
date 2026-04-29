@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🦎 Museo de Historia Natural — Guía de la Base de Datos
 
 ---
@@ -141,4 +142,3 @@ Con servidor  →  npm install -g json-server → json-server --watch db.json
 
 Para el prototipo escolar o de presentación, la Opción A es suficiente.
 La Opción B es para cuando quieras que los pedidos queden guardados de verdad.
-# Museo
